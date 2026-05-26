@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { SideMenuComponent } from "../../../shared/components/side-menu/side-menu.component";
+import { SideMenuComponent } from '../../../shared/components/side-menu/side-menu.component';
 import { JmfrSideMenuComponent, TitleColor } from 'jmfr-side-menu';
 
 @Component({
@@ -10,7 +10,6 @@ import { JmfrSideMenuComponent, TitleColor } from 'jmfr-side-menu';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class AdminLayoutComponent {
-
   isAuthenticated = signal(false);
 
   TitleColor = TitleColor;
@@ -22,5 +21,4 @@ export default class AdminLayoutComponent {
   onLogout() {
     this.isAuthenticated.set(false);
   }
-
 }
