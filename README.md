@@ -1,59 +1,37 @@
-# LayoutApp
+# 04-layout-app
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.2.
+App de layout administrativo que consume la librería publicada `jmfr-side-menu`.
 
-## Development server
+## Stack
 
-To start a local development server, run:
+- Angular 20.2.0
+- TypeScript 5.9.3
+- Tailwind CSS 4.1.13
+- RxJS 7.8.0
 
-```bash
-ng serve
-```
+## Arquitectura
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Layout con rutas hijas lazy; el menú lateral proviene del paquete npm (ver `05-jmfr-workspace`).
 
-## Code scaffolding
+### Estructura
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+| Ruta | Contenido |
+|---|---|
+| `src/app/modules/admin/` | Layout y páginas summary/projects |
+| `src/app/modules/shared/` | side-menu |
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Puesta en marcha
 
 ```bash
-ng build
+pnpm install
+pnpm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Scripts
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+| Comando | Ejecuta |
+|---|---|
+| `pnpm start` | `ng serve` |
+| `pnpm run build` | `ng build` |
+| `pnpm run watch` | `ng build --watch --configuration development` |
+| `pnpm test` | `ng test` |
